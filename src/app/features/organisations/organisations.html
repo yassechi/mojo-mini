@@ -1,0 +1,45 @@
+
+<div class="card">
+  <p-table [value]="Organisations()" [tableStyle]="{ 'min-width': '60rem' }">
+    <ng-template #caption>
+      <div class="flex items-center justify-between">
+        <span class="text-xl font-bold">contrats</span>
+        <p-button icon="pi pi-refresh" rounded raised />
+      </div>
+    </ng-template>
+    <ng-template #header>
+      <tr>
+        <th>logoUrl</th>
+        <th>name</th>
+        <th>code</th>
+        <th>address</th>
+        <th>contactEmail</th>
+        <th>Email autorisé</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </ng-template>
+    <ng-template #body let-org>
+      <tr>
+         <td><img src="{{ org.logoUrl }}" width="50" height="50" alt=""></td>
+        <td>{{ org.name }}</td>
+        <td>{{ org.code }}</td>
+        <td>{{ org.address }}</td>
+        <td>{{ org.contactEmail }}</td>
+        <td>{{ org.emailAutorise }}</td>
+
+        <td>
+          <!-- <p-tag [value]="contrat.inventoryStatus" [severity]="getSeverity(contrat.inventoryStatus)" /> -->
+          <p-tag [value]="org.isActif" />
+        </td>
+        <td><button>View</button></td>
+      </tr>
+    </ng-template>
+    <ng-template #footer>
+      <tr>
+        <td colspan="6">In total there are {{ Organisations() ? Organisations().length : 0 }} contrats.</td>
+      </tr>
+    </ng-template>
+  </p-table>
+</div>
+

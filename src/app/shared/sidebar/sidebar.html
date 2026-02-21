@@ -1,0 +1,15 @@
+<button type="button" (click)="visible = true">Ouvrir le menu</button>
+
+<p-drawer [(visible)]="visible" position="left">
+  <ng-template pTemplate="header">
+    <span>Menu</span>
+  </ng-template>
+
+  <p><a routerLink="organisations">Organisation</a></p>
+  <p><a routerLink="employes">Employes</a></p>
+  <p><a routerLink="contrats">Contrats</a></p>
+  <p><a routerLink="demandes">Demandes</a></p>
+  <p><a routerLink="parametres">Paramètres</a></p>
+
+
+</p-drawer>

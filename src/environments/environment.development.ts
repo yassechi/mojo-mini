@@ -1,0 +1,5 @@
+export const environment = {
+
+  api : 'https://localhost:7000/api'
+
+};

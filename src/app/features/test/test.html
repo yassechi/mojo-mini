@@ -1,0 +1,39 @@
+<!-- <p [style.color] = "style"> test works!</p> -->
+<p-button label="Clique" (onClick)="GetAllOrganisation()"></p-button>
+<p> Voues êtes connecté depuis {{seconde()}}</p>
+<p-button (onClick)="getData()">Observable</p-button>
+<p>lala : {{mdata}}</p>
+
+<div class="card">
+  <p-table [value]="Organisations()" [tableStyle]="{ 'min-width': '50rem' }">
+    <ng-template #header>
+      <tr>
+        <th>logoUrl</th>
+        <th>name</th>
+        <th>code</th>
+        <th>address</th>
+        <th>contactEmail</th>
+        <th>isActif</th>
+        <th>contactEmail</th>
+        <th>emailAutorise</th>
+      </tr>
+    </ng-template>
+    <ng-template #body let-org>
+      <tr>
+        <td>{{ org.logoUrl }}</td>
+        <td>{{ org.name }}</td>
+        <td>{{ org.code }}</td>
+        <td>{{ org.address }}</td>
+        <td>{{ org.contactEmail }}</td>
+        <td>{{ org.isActif }}</td>
+        <td>{{ org.contactEmail }}</td>
+        <td>{{ org.emailAutorise }}</td>
+      </tr>
+    </ng-template>
+  </p-table>
+</div>
+
+<h2>{{num}}</h2>
+<p-input-number [(ngModel)] = num></p-input-number>
+<p-button (click)="increment()">Increment</p-button>
+<p-button (click)="decrement()">Decrement</p-button>

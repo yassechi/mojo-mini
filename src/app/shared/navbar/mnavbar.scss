@@ -1,0 +1,20 @@
+ul{
+  display: flex;
+  justify-content: space-around;
+  list-style-type: none;
+  background-color: darkolivegreen;
+}
+
+ul li {
+  margin: 1rem;
+}
+
+.nav-div{
+  display: flex;
+  justify-content: space-between;
+}
+
+span{
+  margin-right: 1rem;
+}
+
